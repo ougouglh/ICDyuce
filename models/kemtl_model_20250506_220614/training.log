@@ -1,0 +1,83 @@
+2025-05-06 22:06:14,666 - __main__ - INFO - 开始新的训练运行，使用MedBERT模型: D:\ku\medbert-kd-chinese
+2025-05-06 22:06:14,666 - __main__ - INFO - 模型将保存在: ./models\kemtl_model_20250506_220614
+2025-05-06 22:06:14,670 - __main__ - INFO - 加载了 5 个主诊断编码和 53 个其他诊断编码
+2025-05-06 22:06:14,670 - __main__ - INFO - 主诊断编码数量: 5
+2025-05-06 22:06:14,670 - __main__ - INFO - 其他诊断编码数量: 53
+2025-05-06 22:06:14,689 - __main__ - INFO - 加载了 800 条医疗记录
+2025-05-06 22:06:14,690 - __main__ - INFO - 训练集大小: 640, 验证集大小: 64, 测试集大小: 96
+2025-05-06 22:06:14,707 - __main__ - INFO - 已加载分词器: D:\ku\medbert-kd-chinese
+2025-05-06 22:06:14,707 - __main__ - INFO - 从ICD数据中提取了 130 个症状关键词
+2025-05-06 22:06:14,707 - __main__ - INFO - 从ICD数据中提取了 130 个症状关键词
+2025-05-06 22:06:14,707 - __main__ - INFO - 从ICD数据中提取了 130 个症状关键词
+2025-05-06 22:06:16,560 - __main__ - INFO - 从ICD数据初始化了 254 个关系
+2025-05-06 22:06:16,745 - __main__ - INFO - 初始化知识增强模型: KnowledgeEnhancedMedicalICDClassifier
+2025-05-06 22:06:16,999 - __main__ - INFO - 总训练步数: 1600, 预热步数: 240
+2025-05-06 22:06:16,999 - __main__ - INFO - 开始KEMTL增强训练...
+2025-05-06 22:11:53,436 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.05436958874458875, 'global_f1': 0.13513513513513511, 'balanced_f1': 0.04975922953451044, 'combined_f1': 0.0797546511380781, 'high_freq_f1': 0.028089887640449437, 'low_freq_f1': 0.07142857142857144, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:11:53,437 - __main__ - INFO - Epoch 1: Loss=1.7516, Val Main F1=0.1776, Val Other F1=0.0798
+2025-05-06 22:15:48,143 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.30762761544011546, 'global_f1': 0.4831081081081081, 'balanced_f1': 0.09904198365736828, 'combined_f1': 0.2965925690685306, 'high_freq_f1': 0.05522682445759369, 'low_freq_f1': 0.14285714285714288, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:15:48,143 - __main__ - INFO - Epoch 2: Loss=1.7565, Val Main F1=0.2515, Val Other F1=0.2966
+2025-05-06 22:19:42,432 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.3253900613275613, 'global_f1': 0.5101351351351351, 'balanced_f1': 0.05934186975079168, 'combined_f1': 0.2982890220711627, 'high_freq_f1': 0.044609665427509285, 'low_freq_f1': 0.07407407407407407, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:19:42,432 - __main__ - INFO - Epoch 3: Loss=1.1509, Val Main F1=0.3894, Val Other F1=0.2983
+2025-05-06 22:23:36,659 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.3550516323953824, 'global_f1': 0.5371621621621622, 'balanced_f1': 0.058144012321909896, 'combined_f1': 0.3167859356264848, 'high_freq_f1': 0.04081632653061224, 'low_freq_f1': 0.07547169811320754, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:23:36,659 - __main__ - INFO - Epoch 4: Loss=0.7605, Val Main F1=0.6440, Val Other F1=0.3168
+2025-05-06 22:28:00,354 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.36740169552669555, 'global_f1': 0.5979729729729729, 'balanced_f1': 0.12095952579420209, 'combined_f1': 0.36211139809795684, 'high_freq_f1': 0.04519774011299435, 'low_freq_f1': 0.19672131147540983, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:28:00,354 - __main__ - INFO - Epoch 5: Loss=0.4654, Val Main F1=0.6352, Val Other F1=0.3621
+2025-05-06 22:33:10,717 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.3652293019480519, 'global_f1': 0.5844594594594594, 'balanced_f1': 0.11752506049083997, 'combined_f1': 0.3557379406327838, 'high_freq_f1': 0.053231939163498096, 'low_freq_f1': 0.18181818181818182, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:33:10,718 - __main__ - INFO - Epoch 6: Loss=0.3128, Val Main F1=0.6472, Val Other F1=0.3557
+2025-05-06 22:38:20,013 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.38494994588744585, 'global_f1': 0.5844594594594594, 'balanced_f1': 0.09823764284730827, 'combined_f1': 0.3558823493980712, 'high_freq_f1': 0.0483271375464684, 'low_freq_f1': 0.14814814814814814, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:38:20,013 - __main__ - INFO - Epoch 7: Loss=0.1730, Val Main F1=0.6350, Val Other F1=0.3559
+2025-05-06 22:43:35,261 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.40227159992784994, 'global_f1': 0.6351351351351351, 'balanced_f1': 0.08904443091905051, 'combined_f1': 0.37548372199401187, 'high_freq_f1': 0.04905660377358491, 'low_freq_f1': 0.12903225806451613, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:43:35,262 - __main__ - INFO - Epoch 8: Loss=0.1035, Val Main F1=0.6307, Val Other F1=0.3755
+2025-05-06 22:49:00,755 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.40341585497835497, 'global_f1': 0.6587837837837839, 'balanced_f1': 0.12026515151515152, 'combined_f1': 0.39415493009243013, 'high_freq_f1': 0.053030303030303025, 'low_freq_f1': 0.1875, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:49:00,756 - __main__ - INFO - Epoch 9: Loss=0.0651, Val Main F1=0.5956, Val Other F1=0.3942
+2025-05-06 22:54:17,638 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.39565070346320347, 'global_f1': 0.6452702702702703, 'balanced_f1': 0.12215909090909091, 'combined_f1': 0.3876933548808548, 'high_freq_f1': 0.056818181818181816, 'low_freq_f1': 0.1875, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:54:17,639 - __main__ - INFO - Epoch 10: Loss=0.0476, Val Main F1=0.6110, Val Other F1=0.3877
+2025-05-06 22:59:18,531 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.40056141774891774, 'global_f1': 0.6925675675675675, 'balanced_f1': 0.13627090983272133, 'combined_f1': 0.40979996504973554, 'high_freq_f1': 0.06201550387596899, 'low_freq_f1': 0.2105263157894737, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 22:59:18,533 - __main__ - INFO - Epoch 11: Loss=0.0367, Val Main F1=0.6196, Val Other F1=0.4098
+2025-05-06 23:04:15,922 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.4154840818903319, 'global_f1': 0.676818950930626, 'balanced_f1': 0.15736221551960514, 'combined_f1': 0.41655508278018766, 'high_freq_f1': 0.05758157389635316, 'low_freq_f1': 0.2571428571428571, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 4.984375}
+2025-05-06 23:04:15,922 - __main__ - INFO - Epoch 12: Loss=0.0312, Val Main F1=0.6233, Val Other F1=0.4166
+2025-05-06 23:09:12,826 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.41014948593073597, 'global_f1': 0.6891891891891891, 'balanced_f1': 0.1525096525096525, 'combined_f1': 0.4172827758765259, 'high_freq_f1': 0.06177606177606177, 'low_freq_f1': 0.24324324324324323, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 23:09:12,826 - __main__ - INFO - Epoch 13: Loss=0.0278, Val Main F1=0.6212, Val Other F1=0.4173
+2025-05-06 23:14:38,832 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.41947713744588744, 'global_f1': 0.6869712351945854, 'balanced_f1': 0.15610620405140954, 'combined_f1': 0.4208515255639608, 'high_freq_f1': 0.06563706563706564, 'low_freq_f1': 0.24657534246575344, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 4.984375}
+2025-05-06 23:14:38,834 - __main__ - INFO - Epoch 14: Loss=0.0256, Val Main F1=0.6050, Val Other F1=0.4209
+2025-05-06 23:19:42,468 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.40995220057720055, 'global_f1': 0.7027027027027027, 'balanced_f1': 0.16781481774751233, 'combined_f1': 0.4268232403424719, 'high_freq_f1': 0.061657032755298644, 'low_freq_f1': 0.273972602739726, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 23:19:42,468 - __main__ - INFO - Epoch 15: Loss=0.0239, Val Main F1=0.6050, Val Other F1=0.4268
+2025-05-06 23:24:56,676 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.4071112914862915, 'global_f1': 0.7094594594594595, 'balanced_f1': 0.1579697521577322, 'combined_f1': 0.4248468343678277, 'high_freq_f1': 0.06936416184971099, 'low_freq_f1': 0.24657534246575344, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 23:24:56,676 - __main__ - INFO - Epoch 16: Loss=0.0225, Val Main F1=0.6066, Val Other F1=0.4248
+2025-05-06 23:30:10,318 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.41559456168831166, 'global_f1': 0.7027027027027027, 'balanced_f1': 0.17539401476034713, 'combined_f1': 0.4312304263837872, 'high_freq_f1': 0.06909788867562382, 'low_freq_f1': 0.28169014084507044, 'total_samples': 64, 'samples_with_labels': 64, 'avg_true_per_sample': 4.25, 'avg_pred_per_sample': 5.0}
+2025-05-06 23:30:10,318 - __main__ - INFO - Epoch 17: Loss=0.0214, Val Main F1=0.6050, Val Other F1=0.4312
+2025-05-06 23:30:10,318 - __main__ - INFO - 早停: 5 轮未改善
+2025-05-06 23:30:10,496 - __main__ - INFO - 成功配置中文字体支持
+2025-05-06 23:30:14,005 - __main__ - INFO - 训练曲线已保存到 ./models\kemtl_model_20250506_220614
+2025-05-06 23:30:14,005 - __main__ - INFO - 在测试集上评估模型...
+2025-05-06 23:30:26,034 - __main__ - INFO - 其他诊断详细指标: {'sample_level_f1': 0.44691483285233286, 'global_f1': 0.7031082529474812, 'balanced_f1': 0.07211538461538461, 'combined_f1': 0.4073794901383996, 'high_freq_f1': 0.041666666666666664, 'low_freq_f1': 0.10256410256410255, 'total_samples': 96, 'samples_with_labels': 96, 'avg_true_per_sample': 4.729166666666667, 'avg_pred_per_sample': 4.989583333333333}
+2025-05-06 23:30:26,034 - __main__ - INFO - 测试集主诊断准确率: 0.6458
+2025-05-06 23:30:26,034 - __main__ - INFO - 测试集主诊断F1: 0.6425
+2025-05-06 23:30:26,034 - __main__ - INFO - 测试集其他诊断F1: 0.4074
+2025-05-06 23:30:26,036 - __main__ - INFO - 保存完整模型...
+2025-05-06 23:30:26,577 - __main__ - INFO - 
+预测示例:
+2025-05-06 23:30:26,577 - __main__ - INFO - 示例 1:
+2025-05-06 23:30:26,578 - __main__ - INFO - 预测: [I21.401 - 急性非ST段抬高型心肌梗死|I10.x00x028 - 高血压病2级（极高危）;I10.x00x032 - 高血压病3级（极高危）;I25.103 - 冠状动脉粥样硬化性心脏病;I50.907 - 急性心力衰竭;R91.x00x003 - 肺诊断性影像异常]
+2025-05-06 23:30:26,578 - __main__ - INFO - 真实: [I21.401 - 急性非ST段抬高型心肌梗死|E11.900 - 2型糖尿病;I10.x00x028 - 高血压病2级（极高危）;I25.103 - 冠状动脉粥样硬化性心脏病;R91.x00x003 - 肺诊断性影像异常]
+2025-05-06 23:30:26,578 - __main__ - INFO - ---
+2025-05-06 23:30:26,578 - __main__ - INFO - 示例 2:
+2025-05-06 23:30:26,578 - __main__ - INFO - 预测: [I20.800x007 - 微血管性心绞痛|E11.900 - 2型糖尿病;I25.103 - 冠状动脉粥样硬化性心脏病;I49.900 - 心律失常;I70.806 - 颈动脉硬化;R91.x00x003 - 肺诊断性影像异常]
+2025-05-06 23:30:26,578 - __main__ - INFO - 真实: [I50.900x018 - 慢性心功能不全急性加重|I10.x00x032 - 高血压病3级（极高危）;I50.900x008 - 心功能III级(NYHA分级);J18.900 - 肺炎]
+2025-05-06 23:30:26,578 - __main__ - INFO - ---
+2025-05-06 23:30:26,579 - __main__ - INFO - 示例 3:
+2025-05-06 23:30:26,579 - __main__ - INFO - 预测: [I10.x00x032 - 高血压病3级（极高危）|E78.500 - 高脂血症;I70.203 - 下肢动脉粥样硬化;I70.806 - 颈动脉硬化;K76.000 - 脂肪肝;R91.x00x003 - 肺诊断性影像异常]
+2025-05-06 23:30:26,579 - __main__ - INFO - 真实: [I10.x00x032 - 高血压病3级（极高危）|I25.103 - 冠状动脉粥样硬化性心脏病]
+2025-05-06 23:30:26,579 - __main__ - INFO - ---
+2025-05-06 23:30:26,579 - __main__ - INFO - 示例 4:
+2025-05-06 23:30:26,579 - __main__ - INFO - 预测: [I10.x00x032 - 高血压病3级（极高危）|E04.101 - 甲状腺结节;I70.203 - 下肢动脉粥样硬化;I70.806 - 颈动脉硬化;K76.000 - 脂肪肝;R91.x00x003 - 肺诊断性影像异常]
+2025-05-06 23:30:26,579 - __main__ - INFO - 真实: [I10.x00x032 - 高血压病3级（极高危）|I70.203 - 下肢动脉粥样硬化;K76.000 - 脂肪肝]
+2025-05-06 23:30:26,579 - __main__ - INFO - ---
+2025-05-06 23:30:26,579 - __main__ - INFO - 示例 5:
+2025-05-06 23:30:26,579 - __main__ - INFO - 预测: [I20.000 - 不稳定型心绞痛|E11.900 - 2型糖尿病;I10.x00x028 - 高血压病2级（极高危）;I25.103 - 冠状动脉粥样硬化性心脏病;I49.900 - 心律失常;R91.x00x003 - 肺诊断性影像异常]
+2025-05-06 23:30:26,581 - __main__ - INFO - 真实: [I20.000 - 不稳定型心绞痛|E11.900 - 2型糖尿病;I10.x00x028 - 高血压病2级（极高危）;I25.103 - 冠状动脉粥样硬化性心脏病;I25.200 - 陈旧性心肌梗死;I69.300x002 - 陈旧性脑梗死;I70.203 - 下肢动脉粥样硬化;I70.806 - 颈动脉硬化]
+2025-05-06 23:30:26,581 - __main__ - INFO - ---
+2025-05-06 23:30:26,964 - __main__ - INFO - 
+示例文本预测结果: [I20.800x007 - 微血管性心绞痛|E78.500 - 高脂血症;K76.000 - 脂肪肝;R91.x00x003 - 肺诊断性影像异常;I70.806 - 颈动脉硬化;I70.203 - 下肢动脉粥样硬化]
+2025-05-06 23:30:26,965 - __main__ - INFO - 知识增强医疗ICD编码模型训练和评估完成! 模型保存在 ./models\kemtl_model_20250506_220614

@@ -1,0 +1,21 @@
+{
+    "local_bert_path": "D:\\ku\\medbert-kd-chinese",
+    "icd_file_path": "data/enhanced_ICD-10.json",
+    "medical_data_path": "data/clean_data.json",
+    "base_output_dir": "./models",
+    "batch_size": 12,
+    "learning_rate": 2.2e-05,
+    "epochs": 25,
+    "max_grad_norm": 1.0,
+    "warmup_steps": 0.15,
+    "weight_decay": 0.008,
+    "early_stopping_patience": 5,
+    "checkpoint_interval": 5,
+    "keep_best_only": true,
+    "model_type": "KnowledgeEnhancedMedicalICDClassifier",
+    "bert_type": "MedBERT",
+    "use_rich_icd": true,
+    "main_loss_weight": 1.2,
+    "other_loss_weight": 1.5,
+    "run_timestamp": "20250507_091630"
+}
